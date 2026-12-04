@@ -1,6 +1,8 @@
 <div align="center">
 
 <a href="https://tivrin.com">
+
+> **Live Developer Portal:** [tivrin.github.io](https://tivrin.github.io/) · **Official MCP Registry:** `io.github.Tivrin/tivrin-mcp-server` · **Claude Skill:** [`skills/tivrin-job-search/SKILL.md`](https://github.com/Tivrin/tivrin-mcp-server/tree/main/skills/tivrin-job-search) · **mcpservers.org:** [Approved Listing](https://mcpservers.org/servers/tivrin/tivrin-mcp-server)
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tivrin/.github/main/profile/assets/tivrin-logo-white-2400.png" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tivrin/.github/main/profile/assets/tivrin-logo-2400.png" />
