@@ -20,6 +20,7 @@
   <a href="https://apps.apple.com/in/app/id6831881624"><img src="https://img.shields.io/badge/iOS-App_Store-111111?style=for-the-badge&logo=apple&logoColor=white" alt="iOS App" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.highlisted.app"><img src="https://img.shields.io/badge/Android-Google_Play-111111?style=for-the-badge&logo=googleplay&logoColor=white" alt="Android App" /></a>
   <a href="https://tivrin.com/connector"><img src="https://img.shields.io/badge/MCP_Server-v1.2.0_Live-111111?style=for-the-badge&logo=anthropic&logoColor=FACC15" alt="Tivrin MCP Server" /></a>
+  <a href="https://tivrin.com/widgets"><img src="https://img.shields.io/badge/Embed_Widgets-Live-111111?style=for-the-badge&logo=rss&logoColor=FACC15" alt="Embeddable Job Widgets & RSS Feeds" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Channel" /></a>
 </p>
 
@@ -38,20 +39,23 @@
 Tivrin is an AI-first job search and hiring platform engineered for speed and precision:
 
 - **1-Click Autofill Everywhere**: Autofill applications across Workday, Greenhouse, Lever, Ashby, Google Forms, and every company's careers site from a single profile with the [AI Job Copilot Extension](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo).
-- **AI Resume Fit & Tailoring**: Instant fit scoring, shortlist signals, role-specific resume tailoring, grounded cover letters, and verified skill proofs through graded job simulations and domain certifications.
+- **AI Resume Fit, JD Match & Offer Intelligence**: Instant [ATS Resume Score](https://tivrin.com/tools/resume-score), [AI JD Keyword Match](https://tivrin.com/tools/jd-match), [Offer Comparison Calculator](https://tivrin.com/tools/offer-compare), [Salary Calculator](https://tivrin.com/tools/salary-calculator), role-specific tailoring, and verified skill proofs through graded job simulations.
 - **Global Verified Job Index**: **600,000+ open opportunities** from **33,000+ employers** across Global Remote, US, UK, Europe, UAE/GCC, Singapore, and India — synced directly from official company career portals with live stated-pay benchmarks.
 - **Native AI Assistant Integration (MCP)**: Live Model Context Protocol endpoints for Claude, ChatGPT, Cursor, Windsurf, VS Code Copilot, Cline, Zed, and Gemini CLI — instant read-only access at `https://tivrin.com/mcp/public` and full OAuth 2.1 personal & recruiter workflows at `https://tivrin.com/mcp`.
+- **Open Feeds, Embeddable Job Widgets & Alert Bots**: Embed live career-portal job boards and SVG Hiring Badges anywhere via [tivrin.com/widgets](https://tivrin.com/widgets), subscribe via live RSS/Atom/JSON feeds ([`/feeds/rss/remote`](https://tivrin.com/feeds/rss/remote), [`tech`](https://tivrin.com/feeds/rss/tech), [`ai-ml`](https://tivrin.com/feeds/rss/ai-ml), [`finance`](https://tivrin.com/feeds/rss/finance), [`freshers`](https://tivrin.com/feeds/rss/freshers), [`internships`](https://tivrin.com/feeds/rss/internships), [`gulf`](https://tivrin.com/feeds/rss/gulf), [`global`](https://tivrin.com/feeds/rss/global)), or deploy open-source Discord/Slack/Telegram bots in 60 seconds.
 - **Hiring Autopilot for Employers**: AI talent search, Bot Shield applicant verification, structured scorecards, and AI-screened finalists at [tivrin.com/employers](https://tivrin.com/employers).
 
 ---
 
-## Tivrin Open-Source Ecosystem
+## Tivrin Open-Source Ecosystem (12 Public Repositories)
 
-### AI, MCP & Developer Infrastructure
+### AI, MCP, Bots, Embeds & Open Data Infrastructure
 
 | Repository | Focus | Automation / Spec |
 | :--- | :--- | :--- |
-| [**`tivrin/tivrin-mcp-server`**](https://github.com/tivrin/tivrin-mcp-server) | Official Tivrin MCP Server (`io.github.Tivrin/tivrin-mcp-server`), `tivrin-mcp` CLI bridge & 8-client auto-configurator (`init`, `doctor`, `search`, `salary`), plus ready-to-run **n8n**, **Raycast**, **VS Code**, and **Slack/Discord** job-alert bot templates. | Live E2E CI + Official MCP Registry |
+| [**`tivrin/tivrin-mcp-server`**](https://github.com/tivrin/tivrin-mcp-server) | Official Tivrin MCP Server (`io.github.Tivrin/tivrin-mcp-server`), `tivrin-mcp` CLI bridge & 8-client auto-configurator (`init`, `doctor`, `search`, `salary`), plus ready-to-run **n8n**, **Raycast**, **VS Code**, and **Slack/Discord** job-alert templates. | Live E2E CI + Official MCP Registry |
+| [**`tivrin/tivrin-job-alerts-bot`**](https://github.com/tivrin/tivrin-job-alerts-bot) | Zero-dependency **Discord, Slack, Telegram & Webhook** live job-alert bot powered by Tivrin RSS/JSON feeds (`/feeds/rss/[topic].json`) and `/mcp/public`, with Docker, GitHub Actions template, deduplication & 11 topic presets. | Live E2E CI (`rss-json-feed` + MCP) |
+| [**`tivrin/tivrin-embed-widgets`**](https://github.com/tivrin/tivrin-embed-widgets) | Drop-in **HTML, React, Next.js, Vue, Svelte, Notion, Webflow & Framer** templates for embedding Tivrin live job boards ([tivrin.com/widgets](https://tivrin.com/widgets)) and live SVG Hiring Badges (`/api/badge/hiring/[slug]`). | Live E2E CI (`rel="nofollow noopener"`) |
 | [**`tivrin/global-salary-benchmarks-2026`**](https://github.com/tivrin/global-salary-benchmarks-2026) | Open **2026 Global Tech, AI & Finance Stated-Salary Benchmark Dataset** (CSV, JSON, Hugging Face Dataset Card & Kaggle Manifest, CC-BY-4.0, zero PII) computed strictly from live employer-stated pay. | Weekly auto-refresh (Mon 07:00 UTC) |
 | [**`tivrin/awesome-ai-job-search`**](https://github.com/tivrin/awesome-ai-job-search) | Curated developer & job-seeker guide covering ATS resume standards, portal autofill playbooks, compensation calculators, interview prep frameworks, and AI career agents. | Curated + CI verified |
 
@@ -68,7 +72,7 @@ Tivrin is an AI-first job search and hiring platform engineered for speed and pr
 
 ---
 
-## Connect Tivrin in Your AI Assistant (5 Seconds)
+## Connect Tivrin in Your AI Assistant or Site (5 Seconds)
 
 Add Tivrin's live MCP server to **Claude Code**:
 
@@ -80,14 +84,14 @@ claude mcp add --transport http tivrin https://tivrin.com/mcp
 claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 ```
 
-Or auto-configure **Claude Desktop, Cursor, Windsurf, VS Code, Cline, Zed, or Gemini CLI** with one command:
+Embed a live verified job board on any website, newsletter, or Notion page:
 
-```bash
-npx tivrin-mcp init cursor --write
-npx tivrin-mcp doctor
+```html
+<script async src="https://tivrin.com/api/widget/embed.js" data-topic="remote" data-theme="dark" data-limit="8"></script>
+<p><a href="https://tivrin.com/widgets" rel="nofollow noopener">Jobs powered by Tivrin</a></p>
 ```
 
-Explore full setup guides and **n8n / Raycast / VS Code / Slack & Discord** templates inside [**`tivrin/tivrin-mcp-server`**](https://github.com/tivrin/tivrin-mcp-server) or at [tivrin.com/connector](https://tivrin.com/connector).
+Explore full MCP guides inside [**`tivrin/tivrin-mcp-server`**](https://github.com/tivrin/tivrin-mcp-server), deploy community job-alert bots with [**`tivrin/tivrin-job-alerts-bot`**](https://github.com/tivrin/tivrin-job-alerts-bot), or customize embeds with [**`tivrin/tivrin-embed-widgets`**](https://github.com/tivrin/tivrin-embed-widgets) and [tivrin.com/widgets](https://tivrin.com/widgets).
 
 ---
 
@@ -98,8 +102,9 @@ Explore full setup guides and **n8n / Raycast / VS Code / Slack & Discord** temp
 | **Web App** | [tivrin.com](https://tivrin.com) · [Browse Jobs](https://tivrin.com/jobs) · [Remote Worldwide](https://tivrin.com/remote) · [Internships](https://tivrin.com/internships) · [UAE & GCC](https://tivrin.com/ae/jobs) |
 | **Browser Extension** | [AI Job Copilot by Tivrin (Chrome Web Store)](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) · [Extension Hub](https://tivrin.com/extension) |
 | **Mobile Apps** | [iOS App Store](https://apps.apple.com/in/app/id6831881624) · [Google Play](https://play.google.com/store/apps/details?id=com.highlisted.app) |
-| **Career Tools** | [ATS Resume Score](https://tivrin.com/tools/resume-score) · [Salary Calculator](https://tivrin.com/tools/salary-calculator) · [Job Authenticity Checker](https://tivrin.com/check) · [Job Simulations](https://tivrin.com/simulations) · [Courses & Certifications](https://tivrin.com/courses) |
-| **AI & Agent Discovery** | [MCP Server Card](https://tivrin.com/.well-known/mcp/server-card.json) · [llms.txt](https://tivrin.com/llms.txt) · [A2A Agent Card](https://tivrin.com/.well-known/agent-card.json) · [OJCP Manifest](https://tivrin.com/.well-known/ojcp.json) |
+| **Career Tools** | [ATS Resume Score](https://tivrin.com/tools/resume-score) · [AI JD Match](https://tivrin.com/tools/jd-match) · [Offer Compare](https://tivrin.com/tools/offer-compare) · [Salary Calculator](https://tivrin.com/tools/salary-calculator) · [Job Authenticity Checker](https://tivrin.com/check) · [Job Simulations](https://tivrin.com/simulations) |
+| **Widgets & Live Feeds** | [Embed Widget Builder](https://tivrin.com/widgets) · [Remote RSS](https://tivrin.com/feeds/rss/remote) · [AI/ML RSS](https://tivrin.com/feeds/rss/ai-ml) · [Tech RSS](https://tivrin.com/feeds/rss/tech) · [Finance RSS](https://tivrin.com/feeds/rss/finance) · [Internships RSS](https://tivrin.com/feeds/rss/internships) · [Gulf RSS](https://tivrin.com/feeds/rss/gulf) |
+| **AI & Agent Discovery** | [MCP Connector](https://tivrin.com/connector) · [MCP Server Card](https://tivrin.com/.well-known/mcp/server-card.json) · [llms.txt](https://tivrin.com/llms.txt) · [A2A Agent Card](https://tivrin.com/.well-known/agent-card.json) · [OJCP Manifest](https://tivrin.com/.well-known/ojcp.json) |
 | **Telegram** | [Job Alerts Channel (@tivrinjobs)](https://t.me/tivrinjobs) · [Telegram Bot (@TivrinJobsBot)](https://t.me/TivrinJobsBot) |
 | **Community** | [LinkedIn](https://www.linkedin.com/company/tivrin) · [YouTube](https://www.youtube.com/@tivrin) · [Wellfound](https://wellfound.com/company/tivrin) · [Product Hunt](https://www.producthunt.com/products/tivrin) |
 | **Contact** | [team@tivrin.com](mailto:team@tivrin.com) · [support@tivrin.com](mailto:support@tivrin.com) |
