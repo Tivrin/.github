@@ -27,7 +27,7 @@
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Chrome Extension" /></a>
   <a href="https://apps.apple.com/in/app/id6831881624"><img src="https://img.shields.io/badge/iOS-App_Store-111111?style=for-the-badge&logo=apple&logoColor=white" alt="iOS App" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.highlisted.app"><img src="https://img.shields.io/badge/Android-Google_Play-111111?style=for-the-badge&logo=googleplay&logoColor=white" alt="Android App" /></a>
-  <a href="https://tivrin.com/connector"><img src="https://img.shields.io/badge/MCP_Server-v1.2.0_Live-111111?style=for-the-badge&logo=anthropic&logoColor=FACC15" alt="Tivrin MCP Server" /></a>
+  <a href="https://tivrin.com/connector"><img src="https://img.shields.io/badge/MCP_Server-v1.3.0_Live-111111?style=for-the-badge&logo=anthropic&logoColor=FACC15" alt="Tivrin MCP Server" /></a>
   <a href="https://tivrin.com/widgets"><img src="https://img.shields.io/badge/Embed_Widgets-Live-111111?style=for-the-badge&logo=rss&logoColor=FACC15" alt="Embeddable Job Widgets & RSS Feeds" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Channel" /></a>
 </p>
@@ -51,7 +51,7 @@ Tivrin is an AI-first job search and hiring platform engineered for speed and pr
 - **Global Verified Job Index**: **600,000+ open opportunities** from **33,000+ employers** across Global Remote, US, UK, Europe, UAE/GCC, Singapore, and India — synced directly from official company career portals with live stated-pay benchmarks.
 - **Native AI Assistant, IDE & Workflow Automation (MCP + OpenAPI 3.1)**: Live Model Context Protocol endpoints for Claude Code, ChatGPT, Cursor, Windsurf, VS Code Copilot, Cline, Zed, and Gemini CLI — zero-auth access at `https://tivrin.com/mcp/public`, OAuth 2.1 personal & recruiter workflows at `https://tivrin.com/mcp`, public OpenAPI 3.1 schema at `https://tivrin.com/openapi.json`, and ready-to-import workflows for n8n, Make.com, Pipedream, Activepieces, Zapier, IFTTT, and GitHub Actions.
 - **Open Feeds, Embeddable Job Widgets & Employer Hiring Badges**: Embed live career-portal job boards via [tivrin.com/widgets](https://tivrin.com/widgets) and auto-updating SVG Hiring Badges via [tivrin.com/employers/badge](https://tivrin.com/employers/badge), or subscribe to 8 live RSS/Atom/JSON feeds.
-- **Hiring Autopilot for Employers**: AI talent search, Bot Shield applicant verification, structured scorecards, and AI-screened finalists at [tivrin.com/employers](https://tivrin.com/employers).
+- **Hiring Autopilot for Employers & Staffing Agencies**: AI talent search, Bot Shield applicant verification, [AI JD & Scorecard Generator](https://tivrin.com/tools/jd-generator), [Hiring Cost Calculator](https://tivrin.com/tools/hiring-cost-calculator), [Staffing Agency Pro](https://tivrin.com/agencies), and [Hiring Autopilot](https://tivrin.com/employers) — or check [National Campus Leaderboard](https://tivrin.com/colleges/leaderboard) and [Tivrin on GitHub](https://tivrin.com/go/github).
 
 ---
 
