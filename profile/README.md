@@ -23,12 +23,12 @@
 </p>
 
 <p>
-  <a href="https://tivrin.com"><img src="https://img.shields.io/badge/Website-tivrin.com-111111?style=for-the-badge&logo=googlechrome&logoColor=FF5A36" alt="Tivrin Website" /></a>
-  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FF5A36" alt="Chrome Extension" /></a>
+  <a href="https://tivrin.com"><img src="https://img.shields.io/badge/Website-tivrin.com-111111?style=for-the-badge&logo=googlechrome&logoColor=8FA2FF" alt="Tivrin Website" /></a>
+  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=8FA2FF" alt="Chrome Extension" /></a>
   <a href="https://apps.apple.com/in/app/id6831881624"><img src="https://img.shields.io/badge/iOS-App_Store-111111?style=for-the-badge&logo=apple&logoColor=white" alt="iOS App" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.highlisted.app"><img src="https://img.shields.io/badge/Android-Google_Play-111111?style=for-the-badge&logo=googleplay&logoColor=white" alt="Android App" /></a>
-  <a href="https://tivrin.com/connector"><img src="https://img.shields.io/badge/MCP_Server-v1.3.1_(9_Tools)-111111?style=for-the-badge&logo=anthropic&logoColor=FF5A36" alt="Tivrin MCP Server" /></a>
-  <a href="https://tivrin.com/widgets"><img src="https://img.shields.io/badge/Embed_Widgets-Live-111111?style=for-the-badge&logo=rss&logoColor=FF5A36" alt="Embeddable Job Widgets & RSS Feeds" /></a>
+  <a href="https://tivrin.com/connector"><img src="https://img.shields.io/badge/MCP_Server-v1.3.1_(9_Tools)-111111?style=for-the-badge&logo=anthropic&logoColor=8FA2FF" alt="Tivrin MCP Server" /></a>
+  <a href="https://tivrin.com/widgets"><img src="https://img.shields.io/badge/Embed_Widgets-Live-111111?style=for-the-badge&logo=rss&logoColor=8FA2FF" alt="Embeddable Job Widgets & RSS Feeds" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Channel" /></a>
 </p>
 
